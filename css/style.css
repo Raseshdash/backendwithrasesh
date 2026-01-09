@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  background: #222;
+  padding: 12px 20px;
+}
+
+.site-header a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.site-footer {
+  background: #111;
+  color: #ccc;
+  padding: 20px;
+  text-align: center;
+}
+
+.site-footer a {
+  color: #ccc;
+  margin: 0 10px;
+  text-decoration: none;
+}
